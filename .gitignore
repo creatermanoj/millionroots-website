@@ -1,0 +1,9 @@
+# secrets and local env
+.env
+.env.*
+# macOS
+.DS_Store
+# local-only files
+package-lock.json
+millionroots-launch-guide.md
+node_modules/
