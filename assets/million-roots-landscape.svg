@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 650">
+<title>Illustration of a young tree and roots above rolling fields</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#163d2d"/><stop offset="1" stop-color="#102b21"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e0ecbc" opacity=".13"/></pattern>
+  <clipPath id="frame"><rect width="750" height="650" rx="9"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="750" height="650" fill="url(#sky)"/><rect width="750" height="650" fill="url(#dots)"/>
+  <g fill="none" stroke="#d2ddad" opacity=".25"><circle cx="553" cy="181" r="95"/><circle cx="553" cy="181" r="121"/><circle cx="553" cy="181" r="150"/></g>
+  <circle cx="553" cy="181" r="61" fill="#e9b46b"/>
+  <path d="M0 398q115-136 272-96t258 28q116-114 220-79v399H0Z" fill="#416e47"/>
+  <path d="M0 445q134-72 250-38t226-35q125-59 274-25v303H0Z" fill="#31583b"/>
+  <path d="M0 483q96-47 252-24t239-32q140-44 259-24v247H0Z" fill="#234432"/>
+  <path d="M0 533q167-52 315-19t266-21q98-44 169-17v174H0Z" fill="#19372a"/>
+  <g fill="none" stroke="#9bb486" stroke-width="1.5" opacity=".5">
+    <path d="M-30 556q193-72 345-33t272-30q92-45 195-10"/>
+    <path d="M-13 582q163-65 340-32t258-30q88-40 179-25"/>
+    <path d="M-28 609q209-71 369-28t255-34q104-42 174-34"/>
+    <path d="M-34 634q197-44 369-17t246-28q113-53 181-47"/>
+  </g>
+  <g fill="none" stroke="#dfebaa" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="13" d="M362 482c-7-65-1-148 5-226 4-51 9-89 10-124"/>
+    <path stroke-width="7" d="M364 340c-47-26-83-63-112-108m114 81c36-46 78-80 122-99m-113 42c-34-26-55-58-70-91m65 214c30-26 75-51 122-61m-130 88c-52-11-91-26-123-53"/>
+    <path stroke-width="4" opacity=".95" d="M362 478c-18 26-57 23-82 55m86-52c22 34 67 24 111 64m-115-61c-8 34-28 60-44 77m53-69c16 24 20 56 37 75m-89-52c-22 2-44 19-56 30m157-28c23-4 48 9 66 22"/>
+  </g>
+  <g fill="#dbe6a5">
+    <path d="M375 145c-23-23-19-63 10-88 16 37 10 63-10 88Z"/>
+    <path d="M306 180c-36-4-53-34-51-66 30 10 52 29 51 66Z"/>
+    <path d="M257 244c-41 4-66-31-76-59 38 2 65 19 76 59Z"/>
+    <path d="M466 225c12-34 45-54 87-46-18 35-48 59-87 46Z"/>
+    <path d="M472 322c21-27 57-37 88-20-23 27-56 36-88 20Z"/>
+    <path d="M260 372c-35 3-56-17-71-48 35-1 64 14 71 48Z"/>
+  </g>
+  <g fill="#adc983">
+    <path d="M354 275c-36-2-65-12-80-39 36-7 61 8 80 39Z"/>
+    <path d="M398 275c9-29 33-44 66-40-15 26-42 40-66 40Z"/>
+    <path d="M383 189c4-34 28-54 62-66-5 33-28 61-62 66Z"/>
+    <path d="M388 373c21-26 48-33 77-23-16 25-49 29-77 23Z"/>
+    <path d="M323 403c-28 12-58 10-77-12 29-15 55-10 77 12Z"/>
+  </g>
+  <g fill="#f1ce8c"><circle cx="126" cy="222" r="3"/><circle cx="199" cy="114" r="4"/><circle cx="644" cy="239" r="3"/><circle cx="654" cy="103" r="4"/><circle cx="106" cy="342" r="3"/></g>
+</g></svg>
